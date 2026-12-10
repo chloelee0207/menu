@@ -19,9 +19,11 @@ document.addEventListener('DOMContentLoaded', () => {
 // Load and render the photo gallery
 async function loadGallery() {
     try {
-        const response = await fetch('photos.json');
+        // 'no-cache' makes the browser check for a newer photos.json on every visit
+        const response = await fetch('photos.json', { cache: 'no-cache' });
         const data = await response.json();
         renderGallery(data);
+        populateCategoryDropdown(Object.keys(data));
     } catch (error) {
         console.error('Error loading photos:', error);
         document.getElementById('gallery').innerHTML =
@@ -29,6 +31,19 @@ async function loadGallery() {
                 No photos to display yet. Add photos to get started!
             </p>`;
     }
+}
+
+// Build the cuisine dropdown from the categories in photos.json,
+// so a new folder in photos/ shows up without editing index.html
+function populateCategoryDropdown(categories) {
+    const dropdown = document.getElementById('category-select');
+    if (!dropdown) return;
+
+    dropdown.innerHTML = '';
+    dropdown.appendChild(new Option('All Dishes', 'all'));
+    categories.forEach(category => {
+        dropdown.appendChild(new Option(category, category));
+    });
 }
 
 // Generate a random rotation within a range
