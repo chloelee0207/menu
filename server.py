@@ -36,7 +36,8 @@ class PhotoGalleryHandler(SimpleHTTPRequestHandler):
         image_extensions = {'.jpg', '.jpeg', '.png', '.gif', '.webp'}
 
         # Scan each category folder (in alphabetical order)
-        categories = ['Chinese', 'Desserts', 'Drinks', 'Fusion', 'Indian', 'Japanese', 'Korean', 'Malaysian', 'Western']
+        # Every folder inside photos/ is a category, so new ones are picked up automatically
+        categories = sorted(p.name for p in photos_dir.iterdir() if p.is_dir() and not p.name.startswith('.'))
 
         for category in categories:
             category_path = photos_dir / category
