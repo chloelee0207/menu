@@ -1,4 +1,13 @@
 {
+  "Breads & Burgers": [
+    "Bagel with Scrambled Eggs and Smoked Salmon.jpg",
+    "Breakfast Burger.jpg",
+    "Classic Burger with Airfryer Fries.jpg",
+    "Meatballs Sandwich.jpg",
+    "Plant Based Burger.jpg",
+    "Sliders with Tuna Avocado Salad.jpg",
+    "Steak Sandwich.jpg"
+  ],
   "Chinese": [
     "ABC Soup.jpg",
     "Bean & Shrimp Fried Rice.jpg",
@@ -73,46 +82,41 @@
     "Chili Garam Chicken.jpg",
     "Nasi Lemak.jpg"
   ],
+  "Salads": [
+    "Caesar Salad with Grilled Mackerel.jpg",
+    "Chickpea and Spinach Salad with Peanut Dressing.jpg",
+    "Green Salad with Honey Mustard Chicken.jpg",
+    "Hot Honey Halloumi Salad with Pomegranate.jpg",
+    "Mango & Sweet Potato Salad.jpg"
+  ],
   "Thai": [
     "Pad Kra Pao.jpg",
     "Tom Yum Goong.jpg"
   ],
   "Western": [
-    "Bagel with Scrambled Eggs and Smoked Salmon.jpg",
     "Baked Chicken & Mash.jpg",
     "Big Breakfast.jpg",
-    "Breakfast Burger.jpg",
     "Breakfast Casserole with Sausages.jpg",
-    "Caesar Salad with Grilled Mackerel.jpg",
     "Charcuterie Platter.jpg",
     "Cheese Baked Rice.jpg",
-    "Chickpea and Spinach Salad with Peanut Dressing.jpg",
     "Chilli Con Carne.jpg",
-    "Classic Burger with Airfryer Fries.jpg",
     "Coronation Chicken, Sweet Potato Fries, and Tenderstem Broccoli.jpg",
     "Crab Meat Salad Croissant.jpg",
     "Eggplant Parmigiana.jpg",
-    "Green Salad with Honey Mustard Chicken.jpg",
     "Halloween Casserole in Bell Peppers.jpg",
     "Homemade Meatballs with Black Pepper Sauce.jpg",
-    "Hot Honey Halloumi Salad with Pomegranate.jpg",
     "Italian Kale & Sausage Soup.jpg",
-    "Mango & Sweet Potato Salad.jpg",
     "Meatballs Pasta.jpg",
-    "Meatballs Sandwich.jpg",
     "Oven Roasted Squids and Potatoes.jpg",
     "Pan-seared Scallops with Apple Puree and Apple Celery Salad.jpg",
     "Pasta Bake.jpg",
     "Pesto Penne with a side of Tenderstem Broccoli and Chicken.jpg",
     "Pesto Sausages and Chicken with Sweet Potato Mash.jpg",
-    "Plant Based Burger.jpg",
     "Roasted Chicken with Black Pepper Sauce.jpg",
     "Rosti, Spinach, & Poached Eggs.jpg",
     "San Francisco Clam Chowder.jpg",
     "Shepherd's Pie.jpg",
-    "Sliders with Tuna Avocado Salad.jpg",
     "Spaghetti all'Arrabbiata.jpg",
-    "Spinach & Ricotta Quiche.jpg",
-    "Steak Sandwich.jpg"
+    "Spinach & Ricotta Quiche.jpg"
   ]
 }
